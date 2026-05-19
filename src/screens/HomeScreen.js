@@ -1,7 +1,7 @@
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
 import React from 'react'
 
-export default function HomeScreen() {
+export default function HomeScreen({navigation}) {
     return (
         <View style={styles.container}>
             <Text style={styles.text}>Home Screen</Text>
@@ -48,5 +48,3 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
     }
 })
-
-export default HomeScreen;

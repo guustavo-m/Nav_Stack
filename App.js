@@ -1,5 +1,5 @@
 import { NavigationContainer } from '@react-navigation/native';
-import StackNavigator from '@react-navigation/StackNavigator';
+import StackNavigator from './src/navigation/StackNavigator';
 
 function App() {
   return (

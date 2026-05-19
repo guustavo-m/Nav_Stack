@@ -1,7 +1,7 @@
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
 import React from 'react'
 
-export default function ProfileScreen() {
+export default function ProfileScreen({navigation}) {
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Profile Screen</Text>
@@ -42,5 +42,3 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
     }
 })
-
-export default ProfileScreen;

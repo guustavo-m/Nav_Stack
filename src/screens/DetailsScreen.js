@@ -1,7 +1,7 @@
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native'
 import React from 'react'
 
-export default function DetailsScreen() {
+export default function DetailsScreen({navigation}) {
     return (
         <View style={styles.container}>
             <Text style={styles.title}>Details Screen</Text>
@@ -54,5 +54,3 @@ const styles = StyleSheet.create({
         fontWeight: 'bold',
     }
 })
-
-export default DetailsScreen;
