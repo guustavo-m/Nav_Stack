@@ -1,12 +1,11 @@
-import { NavigationContainer } from '@react-navigation/native';
-import StackNavigator from './src/navigation/StackNavigator';
+import 'react-native-gesture-handler'
+import { NavigationContainer } from '@react-navigation/native'
+import DrawerNavigator from './src/navigation/DrawerNavigator'
 
-function App() {
+export default function App() {
   return (
     <NavigationContainer>
-      <StackNavigator/>
+      <DrawerNavigator />
     </NavigationContainer>
-  );
+  )
 }
-
-export default App;
